@@ -23,3 +23,6 @@ command:
   linux: .venv/bin/canrun
   darwin: .venv/bin/canrun
   windows: '.venv\Scripts\canrun.exe'
+
+dependencies:
+  - python
